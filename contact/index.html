@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>메시지 남기기 · Leave a message · 이진수 ChinSu Lee</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>메시지 남기기 <span class="en">Leave a message</span></h1>
+  <p class="lead">
+    이진수에게 연락하고 싶으시면 아래 양식을 남겨 주세요. 확인한 뒤 직접 연락드리겠습니다.
+    <span class="en">If you'd like to get in touch with ChinSu Lee, please fill out the form below. I'll get back to you directly.</span>
+  </p>
+
+  <form id="contact-form" action="https://formspree.io/f/xljnrngj" method="POST">
+    <label><span class="lbl">이름 <span class="en">Name</span> <span class="req">*</span></span>
+      <input type="text" name="name" required autocomplete="name">
+    </label>
+    <label><span class="lbl">소속·직함 <span class="en">Organization / title</span></span>
+      <input type="text" name="organization" autocomplete="organization">
+    </label>
+    <label><span class="lbl">회신받을 이메일 <span class="en">Email for reply</span> <span class="req">*</span></span>
+      <input type="email" name="email" required autocomplete="email">
+    </label>
+    <label><span class="lbl">메시지 <span class="en">Message</span> <span class="req">*</span></span>
+      <textarea name="message" rows="7" required></textarea>
+    </label>
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="_subject" value="[CS_profile] 새 메시지 New message">
+    <button type="submit">보내기 · Send</button>
+    <p id="status" role="status"></p>
+  </form>
+
+  <p class="note">
+    남기신 내용은 이진수 본인에게만 전달되며, 이 페이지나 저장소에 공개되지 않습니다.
+    <span class="en">Your message goes only to ChinSu Lee. It is not published on this page or in the repository.</span>
+  </p>
+  <p class="back">
+    ← <a href="https://github.com/sonovman/CS_profile">소개 페이지</a> ·
+    <a href="https://github.com/sonovman/CS_profile/blob/main/README.en.md">Back to profile</a>
+  </p>
+</main>
+<script>
+const form = document.getElementById('contact-form');
+const status = document.getElementById('status');
+const msg = {
+  sending: '보내는 중입니다… / Sending…',
+  ok: '메시지를 보냈습니다. 감사합니다. / Thanks. Your message has been sent.',
+  err: '전송에 실패했습니다. 잠시 뒤 다시 시도해 주세요. / Something went wrong. Please try again in a moment.'
+};
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = form.querySelector('button');
+  btn.disabled = true;
+  status.className = '';
+  status.textContent = msg.sending;
+  try {
+    const res = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    });
+    if (!res.ok) throw new Error();
+    form.reset();
+    status.className = 'ok';
+    status.textContent = msg.ok;
+  } catch {
+    status.className = 'err';
+    status.textContent = msg.err;
+  } finally {
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
