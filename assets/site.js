@@ -18,6 +18,10 @@
     .then(md => {
       target.innerHTML = marked.parse(md);
 
+      // README 맨 위의 '웹페이지 주소' 안내는 웹페이지에서는 필요 없으므로 숨긴다.
+      const bq = target.querySelector('blockquote');
+      if (bq && bq.querySelector('a[href*="sonovman.github.io/CS_profile"]')) bq.remove();
+
       const seen = {};
       target.querySelectorAll('h1, h2, h3, h4').forEach(h => { h.id = slug(h.textContent, seen); });
 

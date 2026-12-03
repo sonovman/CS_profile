@@ -10,6 +10,11 @@
 
 ---
 
+> **웹페이지 주소**
+> - 국문: [sonovman.github.io/CS_profile](https://sonovman.github.io/CS_profile/)
+> - 영문: [sonovman.github.io/CS_profile/en.html](https://sonovman.github.io/CS_profile/en.html)
+> - 메시지 남기기: [sonovman.github.io/CS_profile/contact/](https://sonovman.github.io/CS_profile/contact/)
+
 엔지니어로 일을 시작해 통산 30년 넘게 기술 곁에서 일했고, 그중 23년을 지식재산(IP) 분야에서 보냈다. 삼성전자, 서울반도체, 휴롬그룹에서 특허 포트폴리오를 기획하고, 다국적 특허 소송과 글로벌 라이선싱 협상, 특허 수익화를 이끌었다. 기계공학, 법학, 컴퓨터정보과학을 차례로 공부한 덕분에 플랜트 설비부터 반도체 증착 공정, AI 기반 특허 분석까지 기술을 직접 읽고 권리로 만들 수 있다.
 
 ## 목차

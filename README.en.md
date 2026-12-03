@@ -10,6 +10,11 @@ Korean Patent Attorney · IP Strategy Executive
 
 ---
 
+> **Web pages**
+> - Korean: [sonovman.github.io/CS_profile](https://sonovman.github.io/CS_profile/)
+> - English: [sonovman.github.io/CS_profile/en.html](https://sonovman.github.io/CS_profile/en.html)
+> - Leave a message: [sonovman.github.io/CS_profile/contact/](https://sonovman.github.io/CS_profile/contact/)
+
 I have spent more than 30 years working with technology, 23 of them in intellectual property. At Samsung Electronics, Seoul Semiconductor, and Hurom Group, I built patent portfolios, led multijurisdictional patent litigation and global licensing negotiations, and turned patents into revenue. My training in mechanical engineering, law, and computer science lets me read the technology myself, from power-plant systems and semiconductor deposition processes to AI-based patent analytics, and turn it into enforceable rights.
 
 ## Contents
