@@ -158,7 +158,7 @@ Serving on courts and dispute panels taught me to look at a case the way the dec
 
 ## 6. Research and AI inventions
 
-I have kept publishing to work through problems I ran into in practice, and I combined my computer science training with patent work to file AI inventions.
+I have kept publishing to work through problems I ran into in practice, and I combined my computer science training with patent work to file AI inventions. I am a member of the Korean Association of Patent Law.
 
 ### Publications
 
