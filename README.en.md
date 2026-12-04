@@ -183,6 +183,12 @@ Compares the USPTO's Manual of Patent Examining Procedure (MPEP) and case law to
 
 ### Honors
 
+**Government honors**
+
+- Commendation of the Deputy Prime Minister and Minister of Science and ICT, for contributions to the development of the Internet, December 3, 2026
+
+**Academic awards**
+
 - Best Paper Award, Intellectual Property Law, Korea Institute of Intellectual Property (KIIP), December 2026
 
 ### AI patent analysis model
