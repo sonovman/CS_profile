@@ -1,4 +1,6 @@
 // README(.en).md를 읽어 웹페이지로 보여 준다. README만 고치면 웹페이지도 함께 바뀐다.
+// 검색엔진·AI 크롤러용 본문은 tools/build_profile.py가 HTML에 미리 구워 둔다(자바스크립트를 실행하지 않는 크롤러 대비).
+// README를 고친 뒤에는 python tools/build_profile.py 를 한 번 실행해 구운 본문도 맞춰 둔다.
 (function () {
   const target = document.getElementById('content');
   const src = target.dataset.src;
@@ -48,6 +50,8 @@
       }
     })
     .catch(() => {
+      // 미리 구워 둔 본문(tools/build_profile.py)이 있으면 그대로 둔다.
+      if (target.dataset.prerendered && target.querySelector('h1, h2')) return;
       target.innerHTML = '<p class="error">내용을 불러오지 못했습니다. / Could not load the page.<br>' +
         '<a href="https://github.com/sonovman/CS_profile">GitHub에서 보기 · View on GitHub</a></p>';
     });

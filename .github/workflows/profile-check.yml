@@ -1,0 +1,16 @@
+# README를 고치고 tools/build_profile.py 실행을 잊으면 이 점검이 실패로 알려 줍니다.
+# (파일을 고치거나 커밋하지 않고, 확인만 합니다.)
+name: profile-check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 구운 페이지가 README·seo/profile.json과 맞는지 확인
+        run: python3 tools/build_profile.py --check

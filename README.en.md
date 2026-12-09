@@ -15,6 +15,8 @@ Korean Patent Attorney · IP Strategy Executive
 > - English: [sonovman.github.io/CS_profile/en.html](https://sonovman.github.io/CS_profile/en.html)
 > - Leave a message: [sonovman.github.io/CS_profile/contact/](https://sonovman.github.io/CS_profile/contact/)
 
+**ChinSu Lee (이진수) is a registered Korean patent attorney and Head of the IP Division (Executive Officer) at Hurom Group.**
+
 I have spent more than 30 years working with technology, 23 of them in intellectual property. At Samsung Electronics, Seoul Semiconductor, and Hurom Group, I built patent portfolios, led multijurisdictional patent litigation and global licensing negotiations, and turned patents into revenue. My training in mechanical engineering, law, and computer science lets me read the technology myself, from power-plant systems and semiconductor deposition processes to AI-based patent analytics, and turn it into enforceable rights.
 
 ## Contents
