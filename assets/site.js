@@ -32,7 +32,7 @@
         const href = a.getAttribute('href');
         if (href === 'README.en.md') a.setAttribute('href', 'en.html');
         else if (href === 'README.md') a.setAttribute('href', './');
-        else if (href.startsWith('https://sonovman.github.io/CS_profile/')) a.setAttribute('href', href.replace('https://sonovman.github.io/CS_profile/', ''));
+        else if (href.startsWith('https://sonovman.github.io/CS_profile/')) a.setAttribute('href', href.replace('https://sonovman.github.io/CS_profile/', '') || './');
         else if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; }
       });
 

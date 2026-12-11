@@ -2,7 +2,7 @@
   "_안내": "검색엔진·AI 검색용 인물 정보의 원본입니다. 고친 뒤 python tools/build_profile.py 를 실행하세요. README에 없는 사실은 넣지 않습니다.",
   "site": "https://sonovman.github.io/CS_profile/",
   "dateCreated": "2026-12-04",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-12",
   "x_default": "en",
   "sitemap": "sitemap.xml",
   "verification": {
@@ -17,13 +17,15 @@
       "file": "index.html",
       "source": "README.md",
       "url": "https://sonovman.github.io/CS_profile/",
-      "title": "이진수 · ChinSu Lee | 변리사 · 휴롬그룹 지식재산본부장",
-      "description": "대한민국 변리사 이진수(ChinSu Lee)의 프로필. 휴롬그룹 지식재산본부장(경영임원). 특허·법무 23년, 글로벌 특허 전략, 다국적 특허 소송, 라이선싱, 특허 수익화, AI 기반 특허 분석.",
+      "title": "이진수 · ChinSu Lee | 변리사 · 지식재산 분석 및 분쟁 해결 전문가",
+      "description": "대한민국 변리사 이진수(ChinSu Lee)의 프로필. 지식재산 분석 및 분쟁 해결 전문가. 삼성전자·서울반도체·휴롬그룹에서 특허·법무 23년, 다국적 특허 소송, 라이선싱, 특허 수익화, AI 기반 특허 분석.",
       "og_title": "이진수 · ChinSu Lee",
-      "og_description": "대한민국 변리사 · 휴롬그룹 지식재산본부장(경영임원)",
+      "og_description": "대한민국 변리사 · 지식재산 분석 및 분쟁 해결 전문가",
       "link_map": {
         "README.en.md": "en.html",
-        "README.md": "./"
+        "README.md": "./",
+        "https://sonovman.github.io/CS_profile/en.html": "en.html",
+        "https://sonovman.github.io/CS_profile/": "./"
       }
     },
     {
@@ -32,13 +34,15 @@
       "file": "en.html",
       "source": "README.en.md",
       "url": "https://sonovman.github.io/CS_profile/en.html",
-      "title": "ChinSu Lee | Korean Patent Attorney · Head of IP, Hurom Group",
-      "description": "ChinSu Lee, Korean patent attorney and Head of IP at Hurom Group: patent strategy, cross-border litigation, licensing, monetization, AI patent analytics.",
+      "title": "ChinSu Lee | Patent Attorney · IP Analytics & Dispute Resolution",
+      "description": "ChinSu Lee, Korean patent attorney specializing in IP analytics and dispute resolution: patent strategy, cross-border litigation, licensing, monetization.",
       "og_title": "ChinSu Lee",
-      "og_description": "Korean Patent Attorney · Head of IP Division, Hurom Group",
+      "og_description": "Korean Patent Attorney · IP Analytics and Dispute Resolution Specialist",
       "link_map": {
         "README.md": "./",
-        "README.en.md": "en.html"
+        "README.en.md": "en.html",
+        "https://sonovman.github.io/CS_profile/": "./",
+        "https://sonovman.github.io/CS_profile/en.html": "en.html"
       }
     }
   ],
@@ -60,15 +64,11 @@
         "Chinsu Lee",
         "Lee ChinSu"
       ],
-      "description": "대한민국 변리사. 휴롬그룹 지식재산본부장(경영임원)이자 사내 AX 실행 리더. 삼성전자·서울반도체·휴롬그룹에서 특허 포트폴리오, 다국적 특허 소송, 라이선싱, 특허 수익화를 이끌었다.",
+      "description": "대한민국 변리사, 지식재산 분석 및 분쟁 해결 전문가. 삼성전자·서울반도체·휴롬그룹에서 특허 포트폴리오, 다국적 특허 소송, 라이선싱, 특허 수익화를 이끌었다.",
       "jobTitle": [
         "변리사",
-        "지식재산본부장(경영임원)"
+        "지식재산 분석 및 분쟁 해결 전문가"
       ],
-      "worksFor": {
-        "@type": "Organization",
-        "name": "휴롬그룹 (㈜휴롬, ㈜휴롬엘에스)"
-      },
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "name": "대한민국 변리사 (제39회 변리사시험 합격, 2003년 3월 등록)",
@@ -124,15 +124,11 @@
         "Chinsu Lee",
         "Lee ChinSu"
       ],
-      "description": "Registered Korean patent attorney. Head of the IP Division (Executive Officer) and AI Transformation Lead at Hurom Group. Led patent portfolios, multijurisdictional litigation, licensing, and patent monetization at Samsung Electronics, Seoul Semiconductor, and Hurom Group.",
+      "description": "Registered Korean patent attorney and specialist in IP analytics and dispute resolution. Led patent portfolios, multijurisdictional litigation, licensing, and patent monetization at Samsung Electronics, Seoul Semiconductor, and Hurom Group.",
       "jobTitle": [
         "Patent Attorney",
-        "Head of IP Division (Executive Officer)"
+        "IP Analytics and Dispute Resolution Specialist"
       ],
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Hurom Group (Hurom Co., Hurom LS)"
-      },
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "name": "Registered Patent Attorney, Republic of Korea (39th Patent Attorney Examination; registered March 2003)",

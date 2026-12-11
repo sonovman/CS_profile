@@ -2,9 +2,9 @@
 
 # ChinSu Lee
 
-Korean Patent Attorney · IP Strategy Executive
+Korean Patent Attorney · IP Analytics and Dispute Resolution Specialist
 
-[한국어](README.md) · **English**
+[한국어](https://sonovman.github.io/CS_profile/) · **English**
 
 </div>
 
@@ -15,7 +15,7 @@ Korean Patent Attorney · IP Strategy Executive
 > - English: [sonovman.github.io/CS_profile/en.html](https://sonovman.github.io/CS_profile/en.html)
 > - Leave a message: [sonovman.github.io/CS_profile/contact/](https://sonovman.github.io/CS_profile/contact/)
 
-**ChinSu Lee (이진수) is a registered Korean patent attorney and Head of the IP Division (Executive Officer) at Hurom Group.**
+**ChinSu Lee (이진수) is a registered Korean patent attorney and a specialist in IP analytics and dispute resolution.**
 
 I have spent more than 30 years working with technology, 23 of them in intellectual property. At Samsung Electronics, Seoul Semiconductor, and Hurom Group, I built patent portfolios, led multijurisdictional patent litigation and global licensing negotiations, and turned patents into revenue. My training in mechanical engineering, law, and computer science lets me read the technology myself, from power-plant systems and semiconductor deposition processes to AI-based patent analytics, and turn it into enforceable rights.
 
@@ -38,7 +38,7 @@ My work has never stopped at filing and prosecuting patents. I focus on turning 
 |---|---|
 | Name | ChinSu Lee |
 | Credential | Registered Patent Attorney, Republic of Korea (39th Patent Attorney Examination; registered March 2003) |
-| Current role | Head of IP Division (Executive Officer) and AI Transformation (AX) Lead, Hurom Group |
+| Current role | Patent Attorney; IP Analytics and Dispute Resolution Specialist |
 | Experience | 30+ years in total, including 23 in patent and legal work |
 | Practice | Global patent strategy, patent infringement litigation, licensing, patent monetization, AI-driven patent analytics |
 | Technology | Semiconductor processes (ALD, CVD, epitaxy, thin film), memory, LED, consumer appliances, power plants |
@@ -100,7 +100,7 @@ I began as a power-plant engineer and went on to lead IP at global companies and
 | Aug 2017 – May 2025 | Hurom Group | Head of IP Division (Executive Officer) | Global patent, trademark, and design litigation; portfolio building |
 | May 2025 – Oct 2025 | Seoul Semiconductor | Executive Vice President; Head of Patent Legal Strategy | Patent monetization, patent sales, licensing |
 | Nov 2025 – Sep 2026 | Seoul Semiconductor | Management Advisor | Patent monetization and global dispute strategy |
-| Nov 2025 – present | Hurom Group (Hurom Co., Hurom LS) | Head of IP Division (Executive Officer) | Group IP (CIPO role); company-wide AX lead |
+| Nov 2025 – Dec 2026 | Hurom Group (Hurom Co., Hurom LS) | Head of IP Division (Executive Officer) | Group IP (CIPO role); company-wide AX lead |
 
 ### Power-plant engineer (1992 – 1999)
 
@@ -137,14 +137,14 @@ I served two executive tenures at this LED and optical-semiconductor company.
 - **Management Advisor (Nov 2025 – Sep 2026)**
   Advised senior management on global patent dispute strategy and long-term monetization.
 
-### Hurom Group: IP leadership and AI transformation (2017 – 2025, 2025 – present)
+### Hurom Group: IP leadership and AI transformation (2017 – 2025, 2025 – 2026)
 
-I have led the IP division of Hurom, a kitchen-appliance and consumer-products company, for nearly nine years.
+Across two tenures, I led the IP division of Hurom, a kitchen-appliance and consumer-products company, for nearly nine years.
 
 - **Head of IP Division (Executive Officer, Aug 2017 – May 2025)**
   Directed patent, trademark, design, and copyright litigation, customs enforcement, and settlements to protect Hurom's core slow-juicer and juice-extraction technology worldwide. Built dense patent coverage to keep copycat products off the market.
-- **Head of IP Division (Executive Officer) and AX Lead (Nov 2025 – present)**
-  Head the IP divisions of both Hurom Co. and Hurom LS. Beyond managing IP, I lead the company-wide AI transformation (AX) program, bringing AI tools into IP and business workflows.
+- **Head of IP Division (Executive Officer) and AX Lead (Nov 2025 – Dec 2026)**
+  Headed the IP divisions of both Hurom Co. and Hurom LS. Beyond managing IP, I led the company-wide AI transformation (AX) program, bringing AI tools into IP and business workflows.
 
 ## 5. Judicial and public service
 
