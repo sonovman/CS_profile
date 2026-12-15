@@ -41,7 +41,7 @@ My work has never stopped at filing and prosecuting patents. I focus on turning 
 | Current role | Patent Attorney; IP Analytics and Dispute Resolution Specialist |
 | Experience | 30+ years in total, including 23 in patent and legal work |
 | Practice | Global patent strategy, patent infringement litigation, licensing, patent monetization, AI-driven patent analytics |
-| Technology | Semiconductor processes (ALD, CVD, epitaxy, thin film), memory, LED, consumer appliances, power plants |
+| Technology | Semiconductor processes (ALD, CVD, epitaxy, thin film), memory, LED, consumer appliances, power plants, computers, the Internet |
 
 What sets my career apart is that I have seen patent disputes from three sides. As an in-house IP head, I protected and expanded my company's rights. As a partner at Korean law firms, I represented clients in litigation. As a technical expert commissioner for Korean courts and a panelist in international dispute resolution, I reviewed cases as a neutral. That experience helps me spot weaknesses in the other side's strategy early and judge whether a dispute is better litigated or settled.
 

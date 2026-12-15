@@ -2,7 +2,7 @@
   "_안내": "검색엔진·AI 검색용 인물 정보의 원본입니다. 고친 뒤 python tools/build_profile.py 를 실행하세요. README에 없는 사실은 넣지 않습니다.",
   "site": "https://sonovman.github.io/CS_profile/",
   "dateCreated": "2026-12-04",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-15",
   "x_default": "en",
   "sitemap": "sitemap.xml",
   "verification": {
@@ -114,7 +114,9 @@
         "AI 기반 특허 분석",
         "진보성",
         "반도체 공정 특허",
-        "도메인 이름 분쟁"
+        "도메인 이름 분쟁",
+        "컴퓨터",
+        "인터넷"
       ]
     },
     "en": {
@@ -174,7 +176,9 @@
         "AI-driven patent analytics",
         "Inventive step",
         "Semiconductor process patents",
-        "Domain name disputes"
+        "Domain name disputes",
+        "Computers",
+        "The Internet"
       ]
     }
   },
